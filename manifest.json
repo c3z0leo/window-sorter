@@ -1,0 +1,1 @@
+{"action":{"default_popup":"popup.html","default_title":"Window Sorter"},"background":{"service_worker":"background.js"},"description":"URLでタブを役割ごとのウィンドウへ振り分ける (動画/AI/編集/プレビュー/その他)","manifest_version":3,"name":"Window Sorter - 窓振り分け","options_page":"options.html","permissions":["tabs","storage"],"version":"2.0.0"}

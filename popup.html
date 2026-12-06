@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <h1>Window Sorter</h1>
+
+  <label class="row">
+    <input type="checkbox" id="autoMode">
+    <span>自動モード（タブを開いたら自動で振り分け）</span>
+  </label>
+  <p class="hint">OFFの間は自由に使えます。ONにするとURLが決まったタブから自動で移動します。</p>
+
+  <label class="row">
+    <input type="checkbox" id="includePinned">
+    <span>固定タブも振り分ける</span>
+  </label>
+  <p class="hint">OFF (初期設定) では固定タブは無視して動かしません。ONにすると固定タブも対象になります。</p>
+
+  <button id="sortBtn" class="primary">今すぐ振り分け</button>
+  <p id="status" class="status"></p>
+
+  <h2>配置の学習</h2>
+  <p class="hint">窓をいつもの位置に置いてから、下で各窓の役割を選んで保存してください。位置と大きさを覚えます。</p>
+  <div id="winList"></div>
+  <button id="saveGeoBtn">選んだ配置を保存</button>
+
+  <h2>保存済みの配置</h2>
+  <div id="geoList" class="hint"></div>
+
+  <p class="hint"><a href="#" id="openOptions">判定ドメインを編集</a></p>
+
+  <script src="popup.js"></script>
+</body>
+</html>
