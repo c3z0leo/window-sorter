@@ -1,0 +1,2 @@
+# window-sorter
+URLでタブを役割ごとのウィンドウへ自動振り分けするChrome拡張機能
